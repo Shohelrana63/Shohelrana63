@@ -1,9 +1,9 @@
 # Hi there, I'm [Shohel Rana Baig][website]👨‍💻
-# Software Engineer | Full-Stack Developer | AI & LLM Application Enthusiast
+## Software Engineer | Full-Stack Developer | AI & LLM Application Enthusiast
 
 ### Welcome to my GitHub's World👋
 
-## I’m a Software Engineer focused on building scalable, high-performance web applications and exploring the intersection of modern software engineering and AI. I'm also Proficient MERN Stack Developer. I strive to create simple, original, and impactful User Experiences.🚀
+### I’m a Software Engineer focused on building scalable, high-performance web applications and exploring the intersection of modern software engineering and AI. I'm also Proficient MERN Stack Developer. I strive to create simple, original, and impactful User Experiences.🚀
 
 - 💻 I'm passionate about what I learn and apply them into real life.
 - ⌚ Goals: Contribute more to Open Source projects. Learn new tech & I will increase my programming knowledge and skills.
