@@ -1,4 +1,5 @@
 # Hi there, I'm [Shohel Rana Baig][website]👨‍💻
+## Software Engineer | Full-Stack Developer | AI & LLM Application Enthusiast
 
 ### Welcome to my GitHub's World👋
 
@@ -6,9 +7,13 @@
 
 - 💻 I'm passionate about what I learn and apply them into real life.
 - ⌚ Goals: Contribute more to Open Source projects. Learn new tech & I will increase my programming knowledge and skills.
-- 👯 I’m looking to collaborate on any kind of interesting projects.
+- 🧠 Exploring AI Engineering, LLM Applications, RAG, and Agentic AI.
+- 🏗️ Interested in scalable architecture, system design, and performance optimization.
+- 🌱 Always learning, experimenting, and improving my engineering skills.
+- 🤝 Open to collaborating on interesting projects and open-source contributions.
+- 🌍 Outside of coding, I love traveling and exploring new places.
 - 📫 How to reach me: shohelrana.beg@gmail.com.
-- 🌐 Fun fact: I love to Explore the world.
+
 
 ### 🤝 Connect with me:
 
